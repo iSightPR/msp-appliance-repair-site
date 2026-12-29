@@ -1,19 +1,39 @@
 # MSP Appliance Repair
 
-Steven Parrish provides residential appliance repair from Colorado Springs to Boulder. The company also operates as MSP Plumbing, Appliance & Electrical.
-Call or text (303) 598-1782. Email stevenrparrish@gmail.com. Call for urgent service. Confirm timing with MSP.
-Standard service call deposit $25 via Stripe or cash on site. Ask about the total diagnostic charge. One year warranty on all work.
-Every six months, $250 covers checks of the oven and stovetop, garbage disposal, microwave, refrigerator and freezer, dishwasher, washer and dryer, water heater check and flush, and furnace. Air conditioners, heat pumps and boilers are outside the plan. An unflushed water heater typically lasts 7–10 years, while a regularly flushed water heater lasts 15–20+ years—a huge difference that helps the plan pay for itself. Regular semi-annual maintenance helps prevent up to 95% of unexpected breakdowns, but it is not a guarantee that nothing will ever break. Regular service calls during normal business hours and scheduled appointments are just $25. After-hours, weekend and holiday emergency calls, such as a 3 AM call for a leaking water heater, normally carry a higher emergency dispatch rate ($150). Maintenance Plan members still pay just the regular $25 service fee, even during emergencies.
+> Steven Parrish owns MSP Appliance Repair, a residential appliance repair and maintenance company serving Colorado’s Front Range from Colorado Springs to Boulder. It also operates as MSP Plumbing, Appliance & Electrical.
 
 ## Services
 
-- [Appliance Repair in Denver & the Front Range | MSP](https://mspappliancerepair.com/)
-- [Appliance Maintenance & Furnace Checks in Colorado | MSP](https://mspappliancerepair.com/appliance-maintenance.html)
-- [Refrigerator & freezer repair in Centennial, CO | MSP](https://mspappliancerepair.com/refrigerator-repair.html)
-- [Dryer repair in Denver, CO | MSP](https://mspappliancerepair.com/dryer-repair.html)
-- [Ice maker repair in Aurora, CO | MSP](https://mspappliancerepair.com/ice-maker-repair.html)
-- [Washer repair in Littleton, CO | MSP](https://mspappliancerepair.com/washer-repair.html)
-- [Dishwasher repair in Parker, CO | MSP](https://mspappliancerepair.com/dishwasher-repair.html)
-- [Oven & stove repair in Englewood, CO | MSP](https://mspappliancerepair.com/oven-stove-repair.html)
-- [Microwave repair in Castle Rock, CO | MSP](https://mspappliancerepair.com/microwave-repair.html)
-- [Emergency appliance repair in Colorado Front Range | MSP](https://mspappliancerepair.com/emergency-appliance-repair.html)
+- Standard and emergency repair for refrigerators, freezers, dryers, ice makers, washers, dishwashers, ovens, stoves and microwaves.
+- Preventive maintenance for home appliances, water heaters and furnaces.
+- Plumbing and electrical repairs by separate request.
+
+## Colorado service area
+
+Colorado Springs, Castle Rock, Parker, Centennial, Englewood, Littleton, Aurora, Denver, Heritage Todd Creek, Lakewood, Arvada and Boulder.
+
+## Contact
+
+- Call or text Steven Parrish at (303) 598-1782. Call for urgent repairs.
+- Email stevenrparrish@gmail.com.
+- [Request a visit](https://mspappliancerepair.com/#contact). MSP confirms appointments separately.
+
+## Maintenance, fees and warranty
+
+- Maintenance costs $250 every six months ($500 for two visits per year). Visits include appliance checks, a water heater check and flush, and a furnace check. The program excludes air conditioners, heat pumps and boilers. Call or text Steven to join.
+- Regular service calls cost $25. Pay the $25 standard deposit via Stripe after confirmation or in cash on site. Ask MSP about the full diagnostic cost before booking.
+- Emergency appliance repair is available 24/7. After-hours, weekend and holiday emergency dispatch normally costs $150. Maintenance members pay $25 for emergency calls. Confirm arrival time with MSP.
+- MSP provides an estimate before repairs. Parts and repairs are quoted separately. All work carries a one-year warranty.
+
+## Key pages
+
+- [MSP Appliance Repair](https://mspappliancerepair.com/)
+- [Maintenance program](https://mspappliancerepair.com/appliance-maintenance.html)
+- [Refrigerator and freezer repair](https://mspappliancerepair.com/refrigerator-repair.html)
+- [Dryer repair](https://mspappliancerepair.com/dryer-repair.html)
+- [Ice maker repair](https://mspappliancerepair.com/ice-maker-repair.html)
+- [Washer repair](https://mspappliancerepair.com/washer-repair.html)
+- [Dishwasher repair](https://mspappliancerepair.com/dishwasher-repair.html)
+- [Oven and stove repair](https://mspappliancerepair.com/oven-stove-repair.html)
+- [Microwave repair](https://mspappliancerepair.com/microwave-repair.html)
+- [Emergency appliance repair](https://mspappliancerepair.com/emergency-appliance-repair.html)
