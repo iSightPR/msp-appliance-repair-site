@@ -6,7 +6,7 @@
 
 - Standard and emergency repair for refrigerators, freezers, dryers, ice makers, washers, dishwashers, ovens, stoves and microwaves.
 - Brands serviced include Bosch, Frigidaire, GE, Haier, Kenmore, KitchenAid, LG, Maytag, Miele, Samsung, Sub-Zero, Thermador, Viking and Whirlpool.
-- Preventive maintenance for home appliances, water heaters and furnaces.
+- Preventive maintenance for home appliances and furnaces.
 - Plumbing and electrical repairs by separate request.
 
 ## Colorado service area
@@ -22,7 +22,7 @@ Colorado Springs, Castle Rock, Parker, Centennial, Englewood, Littleton, Aurora,
 
 ## Maintenance, fees and warranty
 
-- Maintenance costs $250 every six months ($500 for two visits per year). Visits include appliance checks, a water heater check and flush, and a furnace check. The program excludes air conditioners, heat pumps and boilers. Call or text Steven to join.
+- Maintenance costs $250 every six months ($500 for two visits per year). Visits include appliance and furnace checks. The program excludes water heaters, air conditioners, heat pumps and boilers. Call or text Steven to join.
 - Regular service calls cost $25. Pay the $25 standard deposit via Stripe after confirmation or in cash on site. Ask MSP about the full diagnostic cost before booking.
 - Emergency appliance repair is available 24/7. After-hours, weekend and holiday emergency dispatch normally costs $150. Maintenance members pay $25 for emergency calls. Confirm arrival time with MSP.
 - MSP provides an estimate before repairs. Parts and repairs are quoted separately. All work carries a one-year warranty.
